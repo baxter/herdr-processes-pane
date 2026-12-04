@@ -1,0 +1,22 @@
+{
+  "//": [
+    "Type-checks the mod with full strict mode, including null checks and implicit any",
+    "(Herdr's generated jsconfig.json turns those off). Herdr's API types come from the",
+    "gpui-kit.d.ts Herdr writes into the mod folder once it's installed; see the README."
+  ],
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "allowJs": true,
+    "checkJs": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["mods/processes-pane/*.js", "mods/processes-pane/gpui-kit.d.ts"]
+}
